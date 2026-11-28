@@ -7,10 +7,10 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Project-CareConnect-2563EB?style=for-the-badge&logo=heart&logoColor=white" alt="CareConnect"/>
-  <img src="https://img.shields.io/badge/Status-Design%20Phase-orange?style=for-the-badge" alt="Design Phase"/>
-  <img src="https://img.shields.io/badge/Platform-Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
-  <img src="https://img.shields.io/badge/Language-Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
+  <img src="https://img.shields.io/badge/Project-Under%20Development-blue" alt="Project Status"/>
+  <img src="https://img.shields.io/badge/Implementation-30%25-orange" alt="Progress"/>
+  <img src="https://img.shields.io/badge/Flutter-Cross--Platform-blue?logo=flutter" alt="Flutter"/>
+  <img src="https://img.shields.io/badge/Supabase-Authentication-3ECF8E?logo=supabase" alt="Supabase"/>
 </p>
 
 ---
