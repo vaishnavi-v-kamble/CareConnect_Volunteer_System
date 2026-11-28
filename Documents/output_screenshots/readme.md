@@ -1,6 +1,6 @@
 ## 📱 Application Output Screenshots
 
-The following screenshots showcase the current implementation of CareConnect, including the user interfaces and authentication workflows for all four modules.
+The following screenshots showcase the current implementation of CareConnect, including the user interfaces and workflows across the different modules.
 
 ### 🏠 Welcome & Module Selection
 <p align="center">
@@ -12,22 +12,24 @@ The following screenshots showcase the current implementation of CareConnect, in
 <p align="center">
   <img src="Documents/output_screenshots/Admin_login.jpeg" width="250" alt="Admin Login"/>
   <img src="Documents/output_screenshots/Admin_Dashboard.jpeg" width="250" alt="Admin Dashboard"/>
-  <img src="Documents/output_screenshots/Admin_MAnagement_Modules.jpeg" width="250" alt="Admin Management Modules"/>
-   <img src="Documents/output_screenshots/Admin_sidebar.jpeg" width="250" alt="Admin Management side bar"/>
+  <img src="Documents/output_screenshots/Admin_Management_Modules.jpeg" width="250" alt="Admin Management Modules"/>
+  <img src="Documents/output_screenshots/Admin_sidebar.jpeg" width="250" alt="Admin Sidebar"/>
 </p>
 
 ### 🏢 NGO Module
 <p align="center">
   <img src="Documents/output_screenshots/NGO_login.jpeg" width="250" alt="NGO Login"/>
-  <img src="Documents/output_screenshots/NGO_HomePage.jpeg" width="250" alt="NGO home page"/>
+  <img src="Documents/output_screenshots/NGO_HomePage.jpeg" width="250" alt="NGO Home Page"/>
 </p>
 
 ### 🙋 Volunteer Module
 <p align="center">
-  <img src="Documents/output_screenshots/volunteer_HomePAge.jpeg" width="250" alt="Volunteer Home Page"/>
+  <img src="Documents/output_screenshots/Volunteer_HomePAge.jpeg" width="250" alt="Volunteer Home Page"/>
+</p>
 
 ### ❤️ Beneficiary Module
 <p align="center">
-  <img src="Documents/output_screenshots/Beneficiary_HomaPAge.jpeg" width="250" alt="Beneficiary home page"/>
+  <img src="Documents/output_screenshots/Beneficiary_HomePAge.jpeg" width="250" alt="Beneficiary Home Page"/>
+</p>
 
 > 📌 **Note:** These screenshots represent the current application implementation. Additional screens and functionalities will be added as development progresses.
