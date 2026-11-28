@@ -30,7 +30,19 @@ The project aims to provide a centralized system where volunteers can discover o
 ## 🎯 Problem Statement
 
 Volunteering opportunities and community support activities are often communicated through scattered platforms and informal channels. This can make it difficult to discover opportunities, coordinate volunteers, manage activities, and track participation.
+This creates difficulties in:
 
+Discovering suitable volunteering opportunities.
+
+Connecting volunteers with NGOs.
+
+Coordinating community activities.
+
+Managing beneficiary support requests.
+
+Tracking volunteer participation and activities.
+
+Maintaining organized communication between different stakeholders.
 **CareConnect proposes a centralized platform** to simplify these interactions and improve coordination between volunteers and NGOs.
 
 ## 🌟 Project Objectives
